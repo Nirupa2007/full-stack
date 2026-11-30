@@ -1,0 +1,55 @@
+<html>
+<head>
+<title>Sweet Cake Shop</title>
+</head>
+<body bgcolor="pink">
+<center>
+<h1>WELCOME TO SWEET CAKE SHOP</h1>
+<h2>Fresh and Delicious Cakes</h2>
+<hr>
+</center>
+<h2>About Our Shop</h2>
+<p>
+Welcome to Sweet Cake Shop.
+We make fresh, tasty and delicious cakes
+for all special occasions.
+</p>
+<h2>Our Special Cake</h2>
+<img src="C:\program 1\cake image" width="300" height="200"
+alt="Chocolate Cake">
+<h2>Our Cake Varieties</h2>
+<p>We provide different types of cakes.</p>
+<h3>Cake Types</h3>
+<ul>
+<li>Chocolate Cake</li>
+<li>Black Forest Cake</li>
+<li>Vanilla Cake</li>
+<li>Strawberry Cake</li>
+<li>Red Velvet Cake</li>
+</ul>
+<h3>Our Best Selling Cakes</h3>
+<ol>
+<li>Chocolate Cake</li>
+<li>Black Forest Cake</li>
+<li>Red Velvet Cake</li>
+</ol>
+<h2>Listen to Our Music</h2>
+<audio controls>
+<source src="C:\program 1\music.mp3.mp3">
+</audio>
+<h2>Watch Our Cake Making Video</h2>
+<video width="320" height="200" controls>
+<source src="C:\program 1\cake.mp4.mp4" type="video/mp4">
+</video>
+<h2>Contact Us</h2>
+<p>For cake orders, visit our website:</p>
+<a href="https://www.google.com">
+Click Here
+</a>
+<hr>
+<center>
+<h3>Thank You for Visiting!</h3>
+<p>Sweet Cake Shop - Making Every Moment Special</p>
+</center>
+</body>
+</html>
